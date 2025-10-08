@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <docinfo>
+
+    <document-id>franz-Math-420</document-id>
+
+    <macros>\newcommand{\foo}{b^{ar}}</macros>
+    <latex-image-preamble>\usepackage{tikz}</latex-image-preamble>
+  </docinfo>
+
+  <article xml:id="Math-420">
+    <title>Math 420 Exam Sage cells</title>
+
+<p>
+This first cell contains all the relevant commands you need (you may need to scroll down to see everything in the cell). Execute the cell before you begin, and do your work in the other cells. If you encounter errors, let me know.
+<sage>
+<input>
+A=matrix(2,2,[[1,2],[3,4]])
+show(A.rref())
+B=A.T
+show(A)
+show(B)
+show(A.eigenvectors_right())
+def markov_chain(A, x0, N):
+    for i in range(N):
+        x0 = A*x0
+        print (x0.numerical_approx(digits=3))
+v=vector([1,2,3])
+w=vector([4,5,6])
+v*w
+v.norm()
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+<sage>
+<input>
+
+</input>
+
+</sage>
+
+</p>
+  </article>
+
+</pretext>
